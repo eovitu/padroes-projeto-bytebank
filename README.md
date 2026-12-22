@@ -1,5 +1,7 @@
 # Padrões de projeto com Java: ByteBank
 
+![ByteBank](docs/capa.jpg)
+
 Projeto educacional para o desafio **Explorando Padrões de Projetos na Prática com Java**, da DIO. Demonstra Singleton, Strategy e Facade em operações sobre uma conta fictícia. Implementação própria em Java puro, sem bibliotecas externas.
 
 ## Executar
